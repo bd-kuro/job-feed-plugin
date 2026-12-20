@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "job-feed",
+  "description": "Search public, no-auth job feeds (Remote OK, Remotive, We Work Remotely, Arbeitnow) and get clean, normalized job listings.",
+  "version": "0.1.0",
+  "author": { "name": "xKuroGE" },
+  "keywords": ["jobs", "remote-work", "gig", "arbeitnow", "remoteok", "remotive", "weworkremotely"]
+}
